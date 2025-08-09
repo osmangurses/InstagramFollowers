@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Takipçi Takipçi</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="login-card">
+            <div class="logo">
+                <i class="fab fa-instagram"></i>
+                <h1>Instagram Takipçi Takipçi</h1>
+            </div>
+
+            <div class="description">
+                <p>Instagram hesabınızla giriş yaparak takipçilerinizi ve takip ettiklerinizi görüntüleyin.</p>
+            </div>
+
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-users"></i>
+                    <span>Takipçilerinizi görüntüleyin</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-user-plus"></i>
+                    <span>Takip ettiklerinizi listeleyin</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Takipçi istatistiklerinizi analiz edin</span>
+                </div>
+            </div>
+
+            <!-- Giriş Seçenekleri -->
+            <div class="login-options">
+                <div class="option-card" id="direct-login-option">
+                    <div class="option-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="option-content">
+                        <h3>Instagram ile Direkt Giriş</h3>
+                        <p>Instagram hesabınızla güvenli giriş yapın</p>
+                    </div>
+                    <button class="option-btn" onclick="openInstagramLogin()">
+                        <i class="fas fa-external-link-alt"></i>
+                        Instagram'a Git
+                    </button>
+                </div>
+
+                <div class="option-divider">
+                    <span>veya</span>
+                </div>
+
+                <div class="option-card" id="manual-login-option">
+                    <div class="option-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <div class="option-content">
+                        <h3>Manuel Giriş</h3>
+                        <p>Kullanıcı adı ve şifre ile giriş yapın</p>
+                    </div>
+                    <button class="option-btn" onclick="showManualLogin()">
+                        <i class="fas fa-user"></i>
+                        Manuel Giriş
+                    </button>
+                </div>
+            </div>
+
+            <!-- Manuel Giriş Formu (Gizli) -->
+            <form id="instagram-login-form" class="login-form" style="display: none;">
+                <div class="form-group">
+                    <div class="input-wrapper">
+                        <i class="fab fa-instagram"></i>
+                        <input type="text" id="username" name="username" placeholder="Instagram Kullanıcı Adı" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" name="password" placeholder="Instagram Şifre" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="login-btn" id="login-btn">
+                    <i class="fab fa-instagram"></i>
+                    <span id="login-text">Instagram ile Giriş Yap</span>
+                </button>
+
+                <button type="button" class="back-btn" onclick="showLoginOptions()">
+                    <i class="fas fa-arrow-left"></i>
+                    Geri Dön
+                </button>
+            </form>
+
+            <div class="demo-notice" id="demo-notice" style="display: none;">
+                <p><i class="fas fa-info-circle"></i> Demo modunda çalışıyor - gerçek Instagram verileri için giriş yapın</p>
+            </div>
+
+            <div class="error-notice" id="error-notice" style="display: none;">
+                <p><i class="fas fa-exclamation-triangle"></i> <span id="error-message">Bir hata oluştu</span></p>
+            </div>
+
+            <div class="privacy-note">
+                <p><i class="fas fa-shield-alt"></i> Verileriniz güvenle korunur ve sadece sizin erişiminize açıktır.</p>
+            </div>
+
+            <div class="loading-overlay" id="loading-overlay" style="display: none;">
+                <div class="loading-content">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Instagram verileri alınıyor...</p>
+                    <small>Bu işlem birkaç dakika sürebilir</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

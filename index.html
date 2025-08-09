@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takip Analizi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Takip Analizi</h1>
+            <p>Takip durumunuzu analiz edin</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-card">
+                    <h3>👥 Takip Ettiklerim</h3>
+                    <div class="file-upload">
+                        <input type="file" id="followingFile" accept=".txt" />
+                        <label for="followingFile">
+                            <span class="upload-icon">📁</span>
+                            <span class="upload-text">Dosya Seç</span>
+                        </label>
+                    </div>
+                    <div id="followingPreview" class="file-preview"></div>
+                </div>
+
+                <div class="upload-card">
+                    <h3>👤 Beni Takip Edenler</h3>
+                    <div class="file-upload">
+                        <input type="file" id="followersFile" accept=".txt" />
+                        <label for="followersFile">
+                            <span class="upload-icon">📁</span>
+                            <span class="upload-text">Dosya Seç</span>
+                        </label>
+                    </div>
+                    <div id="followersPreview" class="file-preview"></div>
+                </div>
+            </div>
+
+            <button id="analyzeBtn" class="analyze-btn" disabled>
+                🔍 Analiz Et
+            </button>
+
+            <div id="results" class="results-section" style="display: none;">
+                <div class="result-card">
+                    <h3>❌ Sizi Takip Etmeyenler</h3>
+                    <p class="result-description">Bunları takip ediyorsunuz ama onlar sizi takip etmiyor</p>
+                    <div id="notFollowingBack" class="user-list"></div>
+                    <div class="result-stats">
+                        <span id="notFollowingCount">0</span> kişi
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <h3>✅ Sizi Takip Edenler</h3>
+                    <p class="result-description">Bunlar sizi takip ediyor ama siz onları takip etmiyorsunuz</p>
+                    <div id="notFollowingThem" class="user-list"></div>
+                    <div class="result-stats">
+                        <span id="notFollowingThemCount">0</span> kişi
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
