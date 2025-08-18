@@ -34,6 +34,41 @@ header p {
     opacity: 0.9;
 }
 
+.format-info {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.format-info p {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.format-info code {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+.format-info pre {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+    overflow-x: auto;
+}
+
+.format-info pre code {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+}
+
 .upload-section {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -113,10 +148,15 @@ header p {
     overflow-y: auto;
 }
 
+.button-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
 .analyze-btn {
-    display: block;
-    width: 200px;
-    margin: 0 auto 40px;
     padding: 15px 30px;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
